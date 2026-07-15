@@ -39975,5 +39975,12 @@
     "author": "Antoine",
     "description": "Log spending as tags in your daily notes, then turn them into pace-aware budget, holiday, and savings dashboards. Capture via Apple Shortcuts or a quick-add modal. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "arangutambo/finance-tracker"
+  },
+  {
+    "id": "opal-companion",
+    "name": "Opal Companion",
+    "author": "Cyrius",
+    "description": "Companion for the Opal theme: a visual picker for per-note page states, callouts, coloured highlights, task states and image layouts.",
+    "repo": "cyriusweng/obsidian-opal-companion"
   }
 ]
