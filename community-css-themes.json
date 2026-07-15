@@ -4397,5 +4397,12 @@
     "repo": "lisitan/esther-obsidian-typora-themes",
     "screenshot": "screenshot.png",
     "modes": ["dark", "light"]
+  },
+  {
+    "name": "Opal Theme",
+    "author": "Cyrius",
+    "repo": "cyriusweng/obsidian-opal-theme",
+    "screenshot": "screenshot.png",
+    "modes": ["dark", "light"]
   }
 ]
